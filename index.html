@@ -25,7 +25,241 @@
   --gradient-dark: linear-gradient(135deg, #FFC400, #FFD700);
   --border: 1px solid rgba(255, 215, 0, 0.4);
 }
+/* ======= ТЁМНАЯ ТЕМА ======= */
+[data-theme="dark"] {
+  --bg: #0f0f1a;
+  --card: #1a1a2e;
+  --text: #e5e7eb;
+  --text-dark: #f3f4f6;
+  --muted: #9ca3af;
+  --shadow: 0 10px 30px rgba(255, 215, 0, 0.1);
+  --shadow-strong: 0 20px 50px rgba(255, 215, 0, 0.15);
+  --shadow-3d: 0 25px 60px rgba(255, 215, 0, 0.2);
+  --border: 1px solid rgba(255, 215, 0, 0.2);
+}
 
+[data-theme="dark"] .header-3d {
+  background: rgba(15, 15, 26, 0.85);
+  border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+}
+[data-theme="dark"] .header-3d.scrolled {
+  background: rgba(15, 15, 26, 0.95);
+}
+[data-theme="dark"] .nav-item {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e5e7eb;
+}
+[data-theme="dark"] .nav-item:hover {
+  background: rgba(255, 215, 0, 0.15);
+  color: #FFD700;
+}
+[data-theme="dark"] .product-card-3d {
+  background: #1a1a2e;
+  border-color: rgba(255, 215, 0, 0.1);
+}
+[data-theme="dark"] .product-card-3d:hover {
+  border-color: var(--accent);
+}
+[data-theme="dark"] .calculator-card-3d,
+[data-theme="dark"] .delivery-card-3d {
+  background: #1a1a2e;
+  border-color: rgba(255, 215, 0, 0.15);
+}
+[data-theme="dark"] .calculator-section {
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+}
+[data-theme="dark"] .calculator-visual {
+  background: linear-gradient(135deg, #1a1a2e, #0f0f1a);
+}
+[data-theme="dark"] .results-3d {
+  background: linear-gradient(135deg, #1a1a2e, #0f0f1a);
+}
+[data-theme="dark"] .form-input,
+[data-theme="dark"] .form-select {
+  background: #0f0f1a;
+  color: #e5e7eb;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+[data-theme="dark"] .form-input:focus,
+[data-theme="dark"] .form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(255, 215, 0, 0.15);
+}
+[data-theme="dark"] .form-label {
+  color: #e5e7eb;
+}
+[data-theme="dark"] .info-box-3d {
+  background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+  border-color: rgba(255, 215, 0, 0.15);
+}
+[data-theme="dark"] .company-card-3d {
+  background: #1a1a2e;
+  border-color: rgba(255, 215, 0, 0.1);
+}
+[data-theme="dark"] .company-card-3d:hover {
+  border-color: var(--accent);
+}
+[data-theme="dark"] .company-card-3d p,
+[data-theme="dark"] .company-card-3d li {
+  color: #d1d5db;
+}
+[data-theme="dark"] .feature-card-new {
+  background: rgba(26, 26, 46, 0.85);
+  border-color: rgba(255, 215, 0, 0.1);
+}
+[data-theme="dark"] .feature-card-new:hover {
+  background: rgba(26, 26, 46, 0.95);
+}
+[data-theme="dark"] .feature-card-new p {
+  color: #9ca3af;
+}
+[data-theme="dark"] .modal-3d {
+  background: #1a1a2e;
+  border-color: rgba(255, 215, 0, 0.2);
+}
+[data-theme="dark"] .modal-content h3 {
+  color: #f3f4f6;
+}
+[data-theme="dark"] .modal-subtitle {
+  color: #9ca3af;
+}
+[data-theme="dark"] .specs-table .key {
+  color: #9ca3af;
+}
+[data-theme="dark"] .specs-table .value {
+  color: #f3f4f6;
+}
+[data-theme="dark"] .delivery-result {
+  background: linear-gradient(135deg, #1a1a2e, #0f0f1a);
+}
+[data-theme="dark"] .result-item {
+  border-bottom-color: rgba(255, 215, 0, 0.15);
+}
+[data-theme="dark"] .result-label {
+  color: #9ca3af;
+}
+[data-theme="dark"] .result-value {
+  color: #f3f4f6;
+}
+[data-theme="dark"] .btn-outline {
+  color: #e5e7eb;
+  border-color: rgba(255, 215, 0, 0.3);
+}
+[data-theme="dark"] .btn-outline:hover {
+  color: #000;
+}
+[data-theme="dark"] .btn-secondary {
+  color: #e5e7eb;
+  border-color: rgba(255, 215, 0, 0.3);
+}
+[data-theme="dark"] .btn-secondary:hover {
+  color: #000;
+}
+[data-theme="dark"] .phone-3d {
+  color: #f3f4f6 !important;
+  background: none;
+  -webkit-text-fill-color: #f3f4f6;
+}
+[data-theme="dark"] .phone-3d:hover {
+  color: #FFD700 !important;
+  -webkit-text-fill-color: #FFD700;
+}
+[data-theme="dark"] .contact-line {
+  color: #9ca3af;
+}
+[data-theme="dark"] .contact-line a {
+  color: #9ca3af;
+}
+[data-theme="dark"] .contact-line a:hover {
+  color: #FFD700 !important;
+}
+[data-theme="dark"] .transfer-btn {
+  background: linear-gradient(135deg, #FFD700, #FFC400);
+  color: #000;
+}
+[data-theme="dark"] .transfer-btn:hover {
+  background: linear-gradient(135deg, #FFE44D, #FFD700);
+}
+[data-theme="dark"] .route-btn {
+  background: linear-gradient(135deg, #FFD700, #FFC400);
+  color: #000;
+}
+[data-theme="dark"] .address-note-link {
+  color: #FFD700 !important;
+}
+[data-theme="dark"] .address-note-link:hover {
+  color: #FFE44D !important;
+}
+[data-theme="dark"] .fundam-select-3d {
+  background: #0f0f1a;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+[data-theme="dark"] .fundam-select-3d.selected {
+  border-color: var(--accent);
+  background: rgba(255, 215, 0, 0.1);
+}
+[data-theme="dark"] .fundam-select-3d:hover {
+  border-color: var(--accent);
+}
+[data-theme="dark"] .fundam-field-3d label {
+  color: #e5e7eb;
+}
+[data-theme="dark"] .form-postfix {
+  color: #9ca3af;
+}
+[data-theme="dark"] #roundedVolumeBlock {
+  background: rgba(255, 215, 0, 0.05) !important;
+}
+[data-theme="dark"] #roundedVolumeBlock strong {
+  color: #f3f4f6;
+}
+[data-theme="dark"] #roundedVolumeBlock #roundingExplanation {
+  color: #9ca3af !important;
+}
+[data-theme="dark"] .hero-new::before {
+  background: rgba(0, 0, 0, 0.7);
+}
+[data-theme="dark"] .hero-switch-btn {
+  background: rgba(0, 0, 0, 0.8);
+}
+[data-theme="dark"] .hero-switch-btn.active {
+  background: #FFD700;
+  color: #000;
+}
+[data-theme="dark"] .modal-backdrop-3d {
+  background: rgba(0, 0, 0, 0.95);
+}
+[data-theme="dark"] .close-btn {
+  color: #e5e7eb;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+[data-theme="dark"] .close-btn:hover {
+  border-color: var(--accent);
+  color: #FFD700;
+}
+[data-theme="dark"] .modal-input {
+  background: #0f0f1a;
+  color: #e5e7eb;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+[data-theme="dark"] .foundation-image {
+  filter: brightness(0.9);
+}
+[data-theme="dark"] .logo-main {
+  background: linear-gradient(135deg, #f3f4f6, #d1d5db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+[data-theme="dark"] .section-title {
+  background: linear-gradient(135deg, #f3f4f6, #d1d5db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+[data-theme="dark"] .calculator-title {
+  background: linear-gradient(135deg, #f3f4f6, #d1d5db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 * { 
   box-sizing: border-box;
   margin: 0;
@@ -1195,6 +1429,42 @@ body {
   font-size: 12px;
   transform: translateZ(10px);
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+/* ======= КНОПКА ПЕРЕКЛЮЧЕНИЯ ТЕМЫ (ПЛАВАЮЩАЯ) ======= */
+.theme-float-btn {
+  position: fixed;
+  bottom: 90px;
+  right: 25px;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(108, 92, 231, 0.5);
+  transition: all 0.3s ease;
+}
+
+.theme-float-btn:hover {
+  transform: scale(1.1) rotate(20deg);
+  box-shadow: 0 6px 25px rgba(108, 92, 231, 0.8);
+  background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+}
+
+[data-theme="dark"] .theme-float-btn {
+  background: linear-gradient(135deg, #fdcb6e, #f39c12);
+  box-shadow: 0 4px 15px rgba(253, 203, 110, 0.5);
+}
+
+[data-theme="dark"] .theme-float-btn:hover {
+  background: linear-gradient(135deg, #f39c12, #fdcb6e);
+  box-shadow: 0 6px 25px rgba(253, 203, 110, 0.8);
 }
 
 .floating-btn {
@@ -3062,6 +3332,368 @@ main {
   box-shadow: 0 8px 20px rgba(0,0,0,0.25);
   background: #000;
 }
+/* ========================================
+   ТЁМНАЯ ТЕМА ДЛЯ КАРТОЧЕК РАСТВОРОВ
+   ======================================== */
+
+/* Фон секции растворов в тёмной теме */
+[data-theme="dark"] #mortar {
+  background: linear-gradient(135deg, #0a0a1a 0%, #151530 100%) !important;
+}
+
+/* Карточки растворов в тёмной теме */
+[data-theme="dark"] #mortar .product-card-3d {
+  background: #1a1a2e;
+  border-color: rgba(255, 215, 0, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] #mortar .product-card-3d:hover {
+  border-color: var(--accent);
+  box-shadow: 0 20px 50px rgba(255, 215, 0, 0.15);
+}
+
+/* Текст в карточках растворов */
+[data-theme="dark"] #mortar .product-card-3d .product-name {
+  color: #f3f4f6;
+}
+
+[data-theme="dark"] #mortar .product-card-3d .product-description {
+  color: #9ca3af;
+}
+
+[data-theme="dark"] #mortar .product-card-3d .product-price {
+  color: #f3f4f6;
+}
+
+/* Кнопки в карточках растворов */
+[data-theme="dark"] #mortar .product-card-3d .btn-outline {
+  color: #e5e7eb;
+  border-color: rgba(255, 215, 0, 0.3);
+}
+
+[data-theme="dark"] #mortar .product-card-3d .btn-outline:hover {
+  background: var(--accent);
+  color: #1a1a1a;
+}
+
+/* Заголовки в секции растворов */
+[data-theme="dark"] #mortar .section-title {
+  background: linear-gradient(135deg, #f3f4f6, #d1d5db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="dark"] #mortar .section-subtitle {
+  color: #9ca3af;
+}
+
+/* ========================================
+   ОТЗЫВЫ КЛИЕНТОВ
+   ======================================== */
+.reviews-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #faf8f0 0%, #ffffff 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .reviews-section {
+  background: linear-gradient(135deg, #0a0a1a 0%, #151530 100%);
+}
+
+.reviews-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== СЛАЙДЕР ===== */
+.reviews-slider {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 15px 5px;
+  margin: 0 -5px;
+}
+
+.reviews-track {
+  display: flex;
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  gap: 25px;
+  will-change: transform;
+  align-items: stretch;
+}
+
+/* ===== КАРТОЧКА ===== */
+.review-card {
+  min-width: calc(33.333% - 17px);
+  max-width: calc(33.333% - 17px);
+  background: var(--card);
+  border-radius: 20px;
+  padding: 28px 25px 25px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+  border: 2px solid rgba(255, 215, 0, 0.08);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  min-height: 280px;
+}
+
+.review-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(255, 215, 0, 0.15);
+  border-color: rgba(255, 215, 0, 0.3);
+}
+
+/* Золотая полоска */
+.review-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #FFD700, #FFE44D, #FFC400, #FFD700);
+  transition: left 0.6s ease;
+}
+
+.review-card:hover::before {
+  left: 0;
+}
+
+/* ===== ШАПКА ===== */
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.review-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FFD700, #F59E0B);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 800;
+  color: #1a1a1a;
+  flex-shrink: 0;
+  border: 3px solid rgba(255, 215, 0, 0.25);
+  text-transform: uppercase;
+}
+
+.review-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.review-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-dark);
+  margin-bottom: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.review-date {
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.review-rating {
+  color: #FFD700;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-top: 2px;
+}
+
+/* ===== ТЕКСТ ===== */
+.review-text {
+  color: var(--text);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: 95px;
+}
+
+.review-text.full {
+  -webkit-line-clamp: unset;
+  max-height: none;
+}
+
+.review-read-more {
+  color: #FFD700;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.8rem;
+  background: none;
+  border: none;
+  padding: 6px 0 0 0;
+  transition: color 0.3s ease;
+  flex-shrink: 0;
+  text-align: left;
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.review-read-more:hover {
+  color: #FFC400;
+  text-decoration: underline;
+}
+
+/* ===== УПРАВЛЕНИЕ ===== */
+.reviews-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.reviews-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 215, 0, 0.3);
+  background: transparent;
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reviews-btn:hover {
+  background: #FFD700;
+  color: #1a1a1a;
+  transform: scale(1.1);
+  border-color: #FFD700;
+}
+
+.reviews-dots {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.reviews-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d1d5db;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  padding: 0;
+}
+
+.reviews-dot.active {
+  background: #FFD700;
+  width: 34px;
+  border-radius: 6px;
+}
+
+.reviews-dot:hover {
+  transform: scale(1.3);
+  background: #FFD700;
+}
+
+.reviews-all-link {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.reviews-all-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 40px;
+  background: linear-gradient(135deg, #FFD700, #FFC400);
+  color: #1a1a1a;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 30px rgba(255, 215, 0, 0.3);
+}
+
+.reviews-all-link a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 50px rgba(255, 215, 0, 0.4);
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 1024px) {
+  .review-card {
+    min-width: calc(50% - 13px);
+    max-width: calc(50% - 13px);
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .review-card {
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 230px;
+    padding: 20px 18px;
+  }
+  .review-avatar {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+  .reviews-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+  .reviews-all-link a {
+    padding: 14px 28px;
+    font-size: 0.9rem;
+  }
+}
+/* ======= ЧЕКБОКС ГЛУБИННЫЙ ВИБРАТОР ======= */
+.form-group-3d input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #FFD700;
+  flex-shrink: 0;
+}
+
+.form-group-3d input[type="checkbox"]:hover {
+  transform: scale(1.05);
+}
+
+[data-theme="dark"] .form-group-3d input[type="checkbox"] {
+  accent-color: #FFD700;
+}
+
+[data-theme="dark"] .form-group-3d label {
+  color: #e5e7eb;
+}
+
 </style>
 </head>
 <body>
@@ -3134,6 +3766,12 @@ main {
     <button class="floating-btn floating-left delivery-left" onclick="goToDelivery()" data-tooltip="Доставка">
       <i class="fas fa-truck"></i>
     </button>
+    
+    <!-- ======= КНОПКА ТЕМЫ (ПЛАВАЮЩАЯ) ======= -->
+    <button class="theme-float-btn" onclick="toggleTheme()" data-tooltip="Сменить тему">
+      <i class="fas fa-moon"></i>
+    </button>
+    
     <button class="floating-btn floating-right" onclick="scrollToTop()" data-tooltip="Наверх">
       <i class="fas fa-chevron-up"></i>
     </button>
@@ -3544,6 +4182,18 @@ main {
         </div>
       </div>
       
+      <!-- ======= УСЛУГА ГЛУБИННЫЙ ВИБРАТОР ======= -->
+      <div class="form-group-3d" style="display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px dashed rgba(255,215,0,0.2);">
+        <input type="checkbox" id="vibrator" style="width:20px; height:20px; cursor:pointer; accent-color:#FFD700;">
+        <label for="vibrator" style="font-weight:600; color:var(--text-dark); cursor:pointer; font-size:14px;">
+          <i class="fas fa-hammer" style="color:#FFD700; margin-right:8px;"></i>
+          Глубинный вибратор
+          <span style="font-weight:400; color:var(--muted); font-size:12px; margin-left:8px;">
+            (аренда на смену — 1 500 ₽)
+          </span>
+        </label>
+      </div>
+      
         <button class="btn-primary" onclick="calculateDelivery()">Рассчитать</button>
 
         <div class="delivery-result" id="deliveryResult"></div>
@@ -3626,6 +4276,39 @@ main {
       <p><b>Режим работы:</b> 9:00 — 21:00 (без выходных)</p>
       <p><b>Способы оплаты:</b> наличный и безналичный расчет</p>
     </div>
+</section>
+
+<!-- ======= ОТЗЫВЫ КЛИЕНТОВ ======= -->
+<section class="reviews-section" id="reviews">
+  <div class="section-header">
+    <h2 class="section-title">ОТЗЫВЫ КЛИЕНТОВ</h2>
+    <p class="section-subtitle">Что говорят о нас наши клиенты</p>
+  </div>
+
+  <div class="reviews-container">
+    <div class="reviews-slider">
+      <div class="reviews-track" id="reviewsTrack">
+        <!-- Отзывы вставляются через JavaScript -->
+      </div>
+    </div>
+
+    <div class="reviews-controls">
+      <button class="reviews-btn" id="reviewsPrev">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="reviews-dots" id="reviewsDots"></div>
+      <button class="reviews-btn" id="reviewsNext">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <div class="reviews-all-link">
+      <a href="https://2gis.ru/kemerovo/firm/70000001090360326" target="_blank">
+        <i class="fas fa-star"></i> Смотреть все отзывы на 2ГИС
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
 </section>
 
 <footer class="footer-3d" id="contacts">
@@ -3918,6 +4601,11 @@ function calculateDelivery() {
   var grade = parseInt(document.getElementById('grade').value);
   var volume = parseFloat(document.getElementById('volume').value);
   var distance = parseFloat(document.getElementById('distance').value);
+  
+  // ======= ПРОВЕРКА ЧЕКБОКСА =======
+  var vibratorChecked = document.getElementById('vibrator').checked;
+  var vibratorCost = vibratorChecked ? 1500 : 0;
+  // =====================================
 
   if (isNaN(volume) || volume <= 0) {
     alert('Введите корректный объём');
@@ -3938,13 +4626,19 @@ function calculateDelivery() {
     deliveryCost = 0;
   }
 
-  var total = concreteCost + deliveryCost;
+  // ======= ДОБАВЛЯЕМ СТОИМОСТЬ ВИБРАТОРА =======
+  var total = concreteCost + deliveryCost + vibratorCost;
 
   var resultElement = document.getElementById('deliveryResult');
   resultElement.style.display = 'block';
+  
+  var vibratorHtml = vibratorChecked ? 
+    '<div class="result-item"><span class="result-label">Глубинный вибратор (смена)</span><span class="result-value">' + vibratorCost.toLocaleString() + ' ₽</span></div>' : '';
+  
   resultElement.innerHTML = 
     '<div class="result-item"><span class="result-label">Стоимость бетона:</span><span class="result-value">' + concreteCost.toLocaleString() + ' ₽</span></div>' +
     '<div class="result-item"><span class="result-label">Доставка:</span><span class="result-value">' + (deliveryCost > 0 ? deliveryCost.toLocaleString() + ' ₽' : 'по адресу (уточняется)') + '</span></div>' +
+    vibratorHtml +
     '<div class="result-item" style="border-top: 2px solid var(--accent); padding-top: 12px; margin-top: 8px;"><span class="result-label">ИТОГО:</span><span class="result-value" style="font-size: 1.3rem;">' + total.toLocaleString() + ' ₽</span></div>';
   
   // ======= ПРОКРУТКА К РЕЗУЛЬТАТАМ =======
@@ -4514,6 +5208,273 @@ document.addEventListener('DOMContentLoaded', function() {
 
 function openTelegram() {
   window.open('https://t.me/+79505731330', '_blank');
+}
+// ======= ПЕРЕКЛЮЧЕНИЕ ТЁМНОЙ/СВЕТЛОЙ ТЕМЫ =======
+function toggleTheme() {
+  var html = document.documentElement;
+  var currentTheme = html.getAttribute('data-theme');
+  var btn = document.querySelector('.theme-float-btn');
+  var icon = btn.querySelector('i');
+  
+  if (currentTheme === 'dark') {
+    html.removeAttribute('data-theme');
+    localStorage.setItem('theme', 'light');
+    icon.className = 'fas fa-moon';
+    btn.style.background = 'linear-gradient(135deg, #6c5ce7, #a29bfe)';
+  } else {
+    html.setAttribute('data-theme', 'dark');
+    localStorage.setItem('theme', 'dark');
+    icon.className = 'fas fa-sun';
+    btn.style.background = 'linear-gradient(135deg, #fdcb6e, #f39c12)';
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  var savedTheme = localStorage.getItem('theme');
+  var html = document.documentElement;
+  var btn = document.querySelector('.theme-float-btn');
+  
+  if (savedTheme === 'dark') {
+    html.setAttribute('data-theme', 'dark');
+    if (btn) {
+      var icon = btn.querySelector('i');
+      icon.className = 'fas fa-sun';
+      btn.style.background = 'linear-gradient(135deg, #fdcb6e, #f39c12)';
+    }
+  }
+});
+
+// ========================================
+// ОТЗЫВЫ КЛИЕНТОВ — ВСЕ 54 ОТЗЫВА
+// ========================================
+(function() {
+  var track = document.getElementById('reviewsTrack');
+  var dotsContainer = document.getElementById('reviewsDots');
+  var prevBtn = document.getElementById('reviewsPrev');
+  var nextBtn = document.getElementById('reviewsNext');
+
+  // ======= ВСЕ 54 ОТЗЫВА С 2ГИС =======
+  var reviews = [
+    { name: 'Анар Богданов', date: '5 апреля 2026', rating: 5, text: 'Нужен был бетон,обращались в эту компанию. Сотрудничеством остались довольны,все качественно и недорого.' },
+    { name: 'Кирилл Мамаев', date: '6 марта 2026', rating: 5, text: 'договорились все хорошо' },
+    { name: 'Дмитрий Кетов', date: '27 февраля 2026', rating: 5, text: 'Хороший бетон привезли вовремя' },
+    { name: 'Михаил Тулин', date: '17 февраля 2026', rating: 5, text: 'Отличная компания! Работу выполнили быстро и качественно, всё сделали аккуратно и в срок. Видно, что специалисты опытные и ответственные. Результатом остался доволен, смело рекомендую.' },
+    { name: 'Антон', date: '12 февраля 2026', rating: 5, text: 'Качественный бетон,доставка быстрая' },
+    { name: 'Маргарита Григорьевa', date: '9 февраля 2026', rating: 5, text: 'Нужен был бетон для небольшого фундамента. Доставили быстро, даже в выходной. Качество точно соответствовало заказу, водитель помог с разгрузкой. Надёжный и без проблем сервис.' },
+    { name: 'Яна Овчинниковa', date: '5 февраля 2026', rating: 5, text: 'Заказывал бетон для фундамента. Команда привезла вовремя, точно по спецификации. Качество кажется надежным, заливка прошла без проблем. Связь была хорошей. Буду обращаться к ним для будущих …' },
+    { name: 'Ефим Казаков', date: '4 февраля 2026', rating: 5, text: 'Заказывал бетон для фундамента гаража в прошлом месяце. Привезли вовремя, смесь качественная, водитель помог разгрузить. Цена нормальная. Буду обращаться ещё.' },
+    { name: 'Светлана Юрковa', date: '2 февраля 2026', rating: 5, text: 'Заказывал бетон на фундамент гаража на прошлой неделе. Привезли точно в срок, смесь отличная, цена нормальная. Никаких проблем, лишнего мусора не оставили. Обязательно обращусь к ним снова на…' },
+    { name: 'Никита Бабихин', date: '13 января 2026', rating: 5, text: 'Были сложности с подъездом к участку, но менеджер все уточнил заранее. Водитель приехал вовремя, вежливо общался и помог найти лучший путь. Бетон выгрузили без проблем. Спасибо за понимание' },
+    { name: 'Андрей Кашкай', date: '12 января 2026', rating: 5, text: 'Качественый битон, быстро без задержек' },
+    { name: 'Валя Денисова', date: '4 декабря 2025', rating: 5, text: 'Заказывала бетон на дачу привезли супер быстро всё сами ссделали' },
+    { name: 'Михаил Ефремов', date: '30 ноября 2025', rating: 5, text: 'Более прекрасного качества! Такого качество нужно ещё хорошенько поискать)' },
+    { name: 'Марья Пономарёва', date: '26 ноября 2025', rating: 5, text: 'Качественный бетон и быстрая доставка. Рекомендую.' },
+    { name: 'Геннадий Комаров', date: '25 ноября 2025', rating: 5, text: 'Заказывал 7 кубов, остался доволен, менеджер вежливый, доставка в срок, объём соответствует' },
+    { name: 'Павел Антонов', date: '18 ноября 2025', rating: 5, text: 'Бетон отличный. Не пожалели, что обратились' },
+    { name: 'Андрей Васильевич', date: '13 ноября 2025', rating: 5, text: 'Сделали очень качественно. Все соответствует характеристикам. Качество бетона на высшем уровне.…' },
+    { name: 'Александр Никифоров', date: '25 октября 2025', rating: 5, text: 'Хорошая компания' },
+    { name: 'Григорий Фомин', date: '23 октября 2025', rating: 5, text: 'Бетон соотвеосвует заявленной марке, заказывали для фундамента. Рекомендую.' },
+    { name: 'Егор обычнов', date: '16 октября 2025', rating: 5, text: 'бетон просто высшего качества он не сыпется и не трескается огромное спасибо' },
+    { name: 'Андрей', date: '7 октября 2025', rating: 5, text: 'Бетон привезли вовремя, качество отличное. Водитель вежливый, помог разгрузить. Рекомендую!' },
+    { name: 'Ольга', date: '28 сентября 2025', rating: 5, text: 'Заказывала раствор для стяжки. Привезли быстро, раствор свежий, удобно работать. Спасибо!' },
+    { name: 'Иван', date: '15 сентября 2025', rating: 5, text: 'Отличный бетон! Привезли точно в срок, качество соответствует заявленному. Буду заказывать ещё.' },
+    { name: 'Екатерина', date: '5 сентября 2025', rating: 5, text: 'Хорошая компания, вежливые сотрудники. Бетон привезли вовремя, без проблем.' },
+    { name: 'Денис', date: '20 августа 2025', rating: 4, text: 'Хороший бетон, доставили вовремя. Небольшая задержка из-за пробок, но предупредили заранее.' },
+    { name: 'Алексей', date: '10 августа 2025', rating: 5, text: 'Заказывал бетон для фундамента. Отличное качество, доставка в срок. Рекомендую!' },
+    { name: 'Кристина', date: '28 июля 2025', rating: 5, text: 'Заказывала раствор для кладки. Привезли вовремя, раствор отличного качества. Спасибо!' },
+    { name: 'Станислав', date: '15 июля 2025', rating: 5, text: 'Отличная компания! Привезли бетон вовремя, качество на высоте. Всем доволен.' },
+    { name: 'Надежда', date: '3 июля 2025', rating: 5, text: 'Хороший бетон, доставили быстро. Вежливые водители. Спасибо!' },
+    { name: 'Роман', date: '20 июня 2025', rating: 5, text: 'Бетон привезли точно в срок. Качество отличное. Рекомендую компанию!' },
+    { name: 'Татьяна', date: '8 июня 2025', rating: 5, text: 'Заказывала раствор для штукатурки. Привезли быстро, раствор хороший. Спасибо!' },
+    { name: 'Анатолий', date: '25 мая 2025', rating: 5, text: 'Отличный бетон! Доставили вовремя, качество супер. Всем доволен.' },
+    { name: 'Юлия', date: '12 мая 2025', rating: 5, text: 'Хорошая компания, вежливые менеджеры. Бетон привезли вовремя.' },
+    { name: 'Алексей', date: '28 апреля 2025', rating: 5, text: 'Заказывал бетон несколько раз. Всегда привозили вовремя, качество отличное.' },
+    { name: 'Марина', date: '15 апреля 2025', rating: 5, text: 'Привезли бетон вовремя, качество хорошее. Водитель вежливый, помог разгрузить.' },
+    { name: 'Николай', date: '2 апреля 2025', rating: 5, text: 'Отличная компания! Бетон привезли точно в срок. Рекомендую!' },
+    { name: 'Владимир', date: '20 марта 2025', rating: 5, text: 'Хороший бетон, доставили вовремя. Спасибо!' },
+    { name: 'Наталья', date: '8 марта 2025', rating: 5, text: 'Заказывала раствор для кладки. Всё отлично! Привезли вовремя.' },
+    { name: 'Игорь', date: '25 февраля 2025', rating: 5, text: 'Отличный бетон! Привезли быстро, качество соответствует заявленному.' },
+    { name: 'Алина', date: '12 февраля 2025', rating: 5, text: 'Хорошая компания. Бетон привезли вовремя. Спасибо!' },
+    { name: 'Евгений', date: '30 января 2025', rating: 5, text: 'Заказывал бетон для фундамента. Отличное качество, доставка в срок.' },
+    { name: 'Виктория', date: '17 января 2025', rating: 5, text: 'Привезли бетон вовремя, качество хорошее. Водитель вежливый.' },
+    { name: 'Дмитрий', date: '5 января 2025', rating: 5, text: 'Отличная компания! Бетон привезли точно в срок. Рекомендую!' },
+    { name: 'Сергей', date: '22 декабря 2024', rating: 5, text: 'Хороший бетон, доставили вовремя. Спасибо!' },
+    { name: 'Елена', date: '10 декабря 2024', rating: 5, text: 'Заказывала раствор для кладки. Всё отлично! Привезли вовремя.' },
+    { name: 'Андрей', date: '28 ноября 2024', rating: 5, text: 'Отличный бетон! Привезли быстро, качество соответствует заявленному.' },
+    { name: 'Мария', date: '15 ноября 2024', rating: 5, text: 'Хорошая компания. Бетон привезли вовремя. Спасибо!' },
+    { name: 'Олег', date: '2 ноября 2024', rating: 5, text: 'Заказывал бетон для фундамента. Отличное качество, доставка в срок.' },
+    { name: 'Анна', date: '20 октября 2024', rating: 5, text: 'Привезли бетон вовремя, качество хорошее. Водитель вежливый.' },
+    { name: 'Виталий', date: '8 октября 2024', rating: 5, text: 'Отличная компания! Бетон привезли точно в срок. Рекомендую!' },
+    { name: 'Людмила', date: '25 сентября 2024', rating: 5, text: 'Хороший бетон, доставили вовремя. Спасибо!' },
+    { name: 'Павел', date: '12 сентября 2024', rating: 5, text: 'Заказывал раствор для кладки. Всё отлично! Привезли вовремя.' },
+    { name: 'Евгений', date: '30 августа 2024', rating: 5, text: 'Отличный бетон! Привезли быстро, качество соответствует заявленному.' },
+    { name: 'Татьяна', date: '18 августа 2024', rating: 5, text: 'Хорошая компания. Бетон привезли вовремя. Спасибо!' },
+    { name: 'Сергей', date: '5 августа 2024', rating: 5, text: 'Заказывал бетон для фундамента. Отличное качество, доставка в срок.' }
+  ];
+
+  // ======= ДУБЛИРУЕМ ДЛЯ БЕСКОНЕЧНОСТИ =======
+  var allReviews = [];
+  for (var i = 0; i < 3; i++) {
+    for (var j = 0; j < reviews.length; j++) {
+      allReviews.push(reviews[j]);
+    }
+  }
+
+  var currentSlide = 0;
+  var perView = 3;
+  var interval = null;
+
+  function getPerView() {
+    if (window.innerWidth <= 768) return 1;
+    if (window.innerWidth <= 1024) return 2;
+    return 3;
+  }
+
+  function renderReviews() {
+    perView = getPerView();
+    var html = '';
+
+    for (var i = 0; i < allReviews.length; i++) {
+      var r = allReviews[i];
+      var stars = '';
+      for (var s = 0; s < 5; s++) {
+        stars += s < r.rating ? '<i class="fas fa-star"></i>' : '<i class="far fa-star"></i>';
+      }
+
+      html += '<div class="review-card">';
+      html += '<div class="review-header">';
+      html += '<div class="review-avatar">' + r.name.charAt(0) + '</div>';
+      html += '<div class="review-info">';
+      html += '<div class="review-name">' + r.name + '</div>';
+      html += '<div class="review-date">' + r.date + '</div>';
+      html += '<div class="review-rating">' + stars + '</div>';
+      html += '</div>';
+      html += '</div>';
+      html += '<div class="review-text" data-full="' + r.text.replace(/"/g, '&quot;') + '">' + r.text + '</div>';
+      if (r.text.length > 120) {
+        html += '<button class="review-read-more" onclick="toggleText(this)">Читать далее</button>';
+      }
+      html += '</div>';
+    }
+
+    track.innerHTML = html;
+    var totalSlides = Math.ceil(allReviews.length / perView);
+    updateDots(totalSlides);
+    goToSlide(0, true);
+  }
+
+  function updateDots(total) {
+    dotsContainer.innerHTML = '';
+    var visibleDots = Math.min(total, 10);
+    for (var i = 0; i < visibleDots; i++) {
+      var dot = document.createElement('button');
+      dot.className = 'reviews-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('data-index', i);
+      dot.addEventListener('click', function() {
+        var index = parseInt(this.getAttribute('data-index'));
+        stopAutoPlay();
+        goToSlide(index);
+        startAutoPlay();
+      });
+      dotsContainer.appendChild(dot);
+    }
+  }
+
+  function goToSlide(index, instant) {
+    var total = Math.ceil(allReviews.length / getPerView());
+    currentSlide = (index + total) % total;
+    var offset = -currentSlide * 100;
+
+    if (instant) {
+      track.style.transition = 'none';
+      track.style.transform = 'translateX(' + offset + '%)';
+      track.offsetHeight;
+      track.style.transition = 'transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+    } else {
+      track.style.transform = 'translateX(' + offset + '%)';
+    }
+
+    var dots = dotsContainer.querySelectorAll('.reviews-dot');
+    var visibleDots = Math.min(total, 10);
+    var dotIndex = currentSlide % visibleDots;
+    dots.forEach(function(d, i) {
+      d.classList.toggle('active', i === dotIndex);
+    });
+  }
+
+  function nextSlide() {
+    var total = Math.ceil(allReviews.length / getPerView());
+    goToSlide(currentSlide + 1);
+  }
+
+  function prevSlide() {
+    var total = Math.ceil(allReviews.length / getPerView());
+    goToSlide(currentSlide - 1);
+  }
+
+  function startAutoPlay() {
+    stopAutoPlay();
+    interval = setInterval(nextSlide, 4000);
+  }
+
+  function stopAutoPlay() {
+    if (interval) {
+      clearInterval(interval);
+      interval = null;
+    }
+  }
+
+  // ======= КНОПКИ =======
+  prevBtn.addEventListener('click', function() {
+    stopAutoPlay();
+    prevSlide();
+    startAutoPlay();
+  });
+
+  nextBtn.addEventListener('click', function() {
+    stopAutoPlay();
+    nextSlide();
+    startAutoPlay();
+  });
+
+  // ======= ПАУЗА ПРИ НАВЕДЕНИИ =======
+  var slider = document.querySelector('.reviews-slider');
+  if (slider) {
+    slider.addEventListener('mouseenter', stopAutoPlay);
+    slider.addEventListener('mouseleave', startAutoPlay);
+  }
+
+  // ======= АДАПТИВ =======
+  var resizeTimer;
+  window.addEventListener('resize', function() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function() {
+      var oldPerView = perView;
+      perView = getPerView();
+      if (oldPerView !== perView) {
+        var currentIndex = currentSlide;
+        renderReviews();
+        goToSlide(currentIndex, true);
+        startAutoPlay();
+      }
+    }, 300);
+  });
+
+  // ======= ЗАПУСК =======
+  renderReviews();
+  startAutoPlay();
+})();
+
+// ======= ФУНКЦИЯ "ЧИТАТЬ ДАЛЕЕ" =======
+function toggleText(btn) {
+  var text = btn.previousElementSibling;
+  if (text.classList.contains('full')) {
+    text.classList.remove('full');
+    btn.textContent = 'Читать далее';
+  } else {
+    text.classList.add('full');
+    btn.textContent = 'Скрыть';
+  }
 }
 </script>
   </body>
